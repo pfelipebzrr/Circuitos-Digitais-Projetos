@@ -4,6 +4,12 @@
 
 Este projeto consiste em desenvolver um jogo de **Guess the Number (Adivinhe o número)** utilizando o Logisim. O circuito foi desenvolvido com o objetivo de aplicar conceitos de lógica digital vistos durante a disciplina, como registradores, contadores, comparadores, multiplexadores, somadores e circuitos combinacionais. Mesmo utilizando todos esses recursos, buscamos manter a interface do jogo visualmente **limpa e intuitiva**, permitindo que qualquer pessoa consiga jogar sem precisar ter conhecimento prévio sobre o funcionamento do Logisim.
 
+## Observações
+- Em alguns casos, o botão INICIAR precisa ser pressionado por um pouco mais de tempo para que as configurações iniciais sejam aplicadas corretamente.
+- As dicas apresentadas no painel central correspondem à última jogada confirmada, e não necessariamente ao jogador que está atualmente em seu turno.
+- Os botões C.A e C.B são utilizados para confirmar a jogada dos jogadores A e B, respectivamente. Após a confirmação, o turno é passado para o outro jogador.
+- A partida só é encerrada quando os cronômetros de ambos os jogadores chegam a zero. Nesse momento, os placares são comparados para determinar o vencedor ou indicar um empate.
+
 ## Objetivo do jogo
 
 Dois jogadores, **A e B**, terão como objetivo descobrir duas coordenadas secretas, **X e Y**, geradas aleatoriamente pelo circuito.
